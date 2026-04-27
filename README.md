@@ -22,9 +22,11 @@ Las imágenes deben mantenerse dentro de la carpeta assets
 
 Si se agregan nuevas dependencias, ejecutar nuevamente:
 
+Recursos adicionales
+
 Se adjuntan los siguientes recursos para complementar la documentación del proyecto:
 
-Manual de usuario
+Manual de uso
 Archivo APK para instalación de la aplicación
 
 Puedes acceder a ambos en el siguiente enlace:
